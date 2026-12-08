@@ -8,8 +8,8 @@ Implementación y validación experimental de un nodo IoT basado en **Arduino Un
 
 ## 👥 Autores
 - Luis Ángel Beltrán Rodríguez (`lanbeltranr@poligran.edu.co`)
-- Miguel Ángel Borray Rivera (`miborray@poligran.edu.co`)
-- Nicolas Alejandro Bohorquez Gross (`nibohorquez@poligran.edu.co`)
+- Miguel Ángel Borray Rivera (`mborray@poligran.edu.co`)
+- Nicolas Alejandro Bohorquez Gross (`nbohorquezgross@poligran.edu.co`)
 
 *Facultad de Ingeniería, Diseño e Innovación — Ingeniería de Software*
 
