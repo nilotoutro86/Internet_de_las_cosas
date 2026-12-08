@@ -32,7 +32,7 @@ El desarrollo del proyecto se organiza progresivamente en tres entregas académi
 | Entrega | Semana | Enfoque Técnico | Recurso / Rama |
 | :--- | :---: | :--- | :--- |
 | **Entrega 1** | Semana 3 | Estado del arte de la plataforma Arduino, comparativa de simuladores electrónicos y monitoreo básico de variables. | Documentación base (`main`) |
-| **Entrega 2** | Semana 5 | Diseño y simulación de enlace serial y comunicación inalámbrica por **Bluetooth** con Arduino Uno. | Arquitectura serial / Bluetooth |
+| **Entrega 2** | Semana 5 | Diseño y simulación de enlace serial y comunicación inalámbrica por **Bluetooth** con Arduino Uno. | Arquitectura serial / Bluetooth | (https://github.com/nickbohorquez/DispositivoComunicacionBluetooth/tree/poligran-arduino-bluetooth-serial)
 | **Entrega 3 (Final)** | Semana 7 | Nodo IoT con **ATmega328P + módulo Wi-Fi ESP8266**, adquisición analógica (`A0`) y telemetría/alertas sobre **IPv4**. | [Rama `ENTREGA-3`](https://github.com/nilotoutro86/Internet_de_las_cosas/tree/ENTREGA-3) · [Simulación Wokwi](https://wokwi.com/projects/482843918371428353) |
 
 ---
