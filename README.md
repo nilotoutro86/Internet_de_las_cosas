@@ -6,7 +6,7 @@ Implementación en **Arduino Uno Rev3 (ATmega328P @ 16 MHz)** simulada en **Wokw
 - Luis Ángel Beltrán Rodríguez
 - Miguel Ángel Borray Rivera
 - Nicolas Alejandro Bohorquez Gross  
-*Ingeniería de Software — Institución Universitaria Politécnico Grancolombiano*
+*Ingeniería de Software — Politécnico Grancolombiano*
 
 ## Distribución de Pines
 | Pin Arduino | Componente / Señal | Canal Analizador Lógico |
