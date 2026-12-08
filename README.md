@@ -5,7 +5,7 @@
 [![Entrega Final](https://img.shields.io/badge/Rama%20Activa-ENTREGA--3-2ea44f?style=for-the-badge)](https://github.com/nilotoutro86/Internet_de_las_cosas/tree/ENTREGA-3)
 [![Simulación](https://img.shields.io/badge/Simulador-Wokwi-ff9800?style=for-the-badge)](https://wokwi.com/projects/482843918371428353)
 
-Repositorio académico del módulo teórico-práctico **Internet de las Cosas (IoT)** de la **Facultad de Ingeniería, Diseño e Innovación** (**Institución Universitaria Politécnico Grancolombiano**). Aquí se centralizan los prototipos embebidos, simulaciones electrónicas, registros experimentales y artículos técnicos en formato IEEE desarrollados durante el curso.
+Repositorio académico del módulo teórico-práctico **Internet de las Cosas (IoT)** de la **Facultad de Ingeniería, Diseño e Innovación** (**Politécnico Grancolombiano**). Aquí se centralizan los prototipos embebidos, simulaciones electrónicas, registros experimentales y artículos técnicos en formato IEEE desarrollados durante el curso.
 
 ---
 
