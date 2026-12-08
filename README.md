@@ -7,7 +7,7 @@
 Implementación y validación experimental de un nodo IoT basado en **Arduino Uno (ATmega328P @ 16 MHz)** con módulo **Wi-Fi ESP8266** (`SoftwareSerial` en `D2`/`D3`), adquisición analógica en `A0`, indicadores LED en `D8`/`D9` y telemetría/alerta sobre **IPv4**, desarrollado para el módulo **Internet de las Cosas** en la **Institución Universitaria Politécnico Grancolombiano**.
 
 ## 👥 Autores
-- Luis Ángel Beltrán Rodríguez (`lubeltran@poligran.edu.co`)
+- Luis Ángel Beltrán Rodríguez (`lanbeltranr@poligran.edu.co`)
 - Miguel Ángel Borray Rivera (`miborray@poligran.edu.co`)
 - Nicolas Alejandro Bohorquez Gross (`nibohorquez@poligran.edu.co`)
 
