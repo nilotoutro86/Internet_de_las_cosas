@@ -10,9 +10,9 @@ Repositorio académico del módulo teórico-práctico **Internet de las Cosas (I
 ---
 
 ## 👥 Equipo de Trabajo
-- **Luis Ángel Beltrán Rodríguez** — `lubeltran@poligran.edu.co`
-- **Miguel Ángel Borray Rivera** — `miborray@poligran.edu.co`
-- **Nicolas Alejandro Bohorquez Gross** — `nibohorquez@poligran.edu.co`
+Luis Ángel Beltrán Rodríguez (lanbeltranr@poligran.edu.co)
+Miguel Ángel Borray Rivera (mborray@poligran.edu.co)
+Nicolas Alejandro Bohorquez Gross (nbohorquezgross@poligran.edu.co)
 
 ---
 
