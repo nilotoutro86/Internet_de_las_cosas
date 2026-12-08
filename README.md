@@ -15,7 +15,7 @@ Proyecto del módulo **Internet de las Cosas** (**Politécnico Grancolombiano**)
 *Facultad de Ingeniería, Diseño e Innovación — Ingeniería de Software*
 
 ## 🔗 Enlaces del Proyecto
-- **Artículo Técnico (Formato IEEE):** [Consultar documento IEEE](PEGAR_AQUI_EL_LINK_DEL_TRABAJO_IEEE)
+- **Artículo Técnico (Formato IEEE):** [Consultar documento IEEE](https://github.com/nilotoutro86/Internet_de_las_cosas/blob/ENTREGA-3/Documento%20Entrega.pdf)
 - **Simulación Interactiva en Wokwi:** https://wokwi.com/projects/482843918371428353
 - **Repositorio Principal en GitHub:** https://github.com/nilotoutro86/Internet_de_las_cosas
 - **Rama de esta Entrega:** https://github.com/nilotoutro86/Internet_de_las_cosas/tree/ENTREGA-3
