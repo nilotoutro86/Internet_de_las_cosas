@@ -5,7 +5,7 @@
 [![Wokwi](https://img.shields.io/badge/Simulación-Wokwi-ff9800?style=for-the-badge)](https://wokwi.com/projects/482843918371428353)
 [![Artículo IEEE](https://img.shields.io/badge/Documento-Artículo%20IEEE-b31b1b?style=for-the-badge)](PEGAR_AQUI_EL_LINK_DEL_TRABAJO_IEEE)
 
-Proyecto del módulo **Internet de las Cosas** (**Institución Universitaria Politécnico Grancolombiano**) correspondiente a la implementación y validación experimental de un nodo embebido con **Arduino Uno (ATmega328P)** y módulo **Wi-Fi ESP8266** para adquisición analógica (`A0`) y telemetría/alertas sobre **IPv4**.
+Proyecto del módulo **Internet de las Cosas** (**Politécnico Grancolombiano**) correspondiente a la implementación y validación experimental de un nodo embebido con **Arduino Uno (ATmega328P)** y módulo **Wi-Fi ESP8266** para adquisición analógica (`A0`) y telemetría/alertas sobre **IPv4**.
 
 ## 👥 Autores
 - **Luis Ángel Beltrán Rodríguez** — `lanbeltranr@poligran.edu.co`
