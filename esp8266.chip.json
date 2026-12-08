@@ -1,0 +1,14 @@
+{
+  "name": "ESP8266 Wi-Fi (ESP-01)",
+  "author": "nilotoutro86",
+  "pins": [
+    "TX",
+    "CH_PD",
+    "RST",
+    "VCC",
+    "RX",
+    "GPIO0",
+    "GPIO2",
+    "GND"
+  ]
+}

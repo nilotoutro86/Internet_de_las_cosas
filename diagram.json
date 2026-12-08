@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "author": "nilotoutro86",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 60, "left": -40, "attrs": {} },
+    { "type": "chip-esp8266", "id": "esp", "top": 116.22, "left": 312, "attrs": {} },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 296.3,
+      "left": 143.8,
+      "rotate": 180,
+      "attrs": { "value": "512" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_ok",
+      "top": -40,
+      "left": 110,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 15,
+      "left": 110,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    { "type": "wokwi-led", "id": "led_err", "top": -40, "left": 155, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 15,
+      "left": 155,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-logic-analyzer",
+      "id": "logic1",
+      "top": 280,
+      "left": -30,
+      "attrs": { "bufferSize": "10000" }
+    }
+  ],
+  "connections": [
+    [ "uno:3.3V", "esp:VCC", "red", [ "v24", "h235", "v-160" ] ],
+    [ "uno:3.3V", "esp:CH_PD", "red", [ "v24", "h235", "v-180" ] ],
+    [ "uno:GND.2", "esp:GND", "black", [ "v32", "h255", "v-130" ] ],
+    [ "uno:2", "esp:TX", "green", [ "v-25", "h145", "v85" ] ],
+    [ "uno:3", "esp:RX", "blue", [ "v-15", "h135", "v115" ] ],
+    [ "uno:5V", "pot1:VCC", "red", [ "v16", "h85" ] ],
+    [ "uno:GND.1", "pot1:GND", "black", [ "v20", "h75" ] ],
+    [ "uno:A0", "pot1:SIG", "gold", [ "v12", "h25" ] ],
+    [ "uno:8", "r1:2", "orange", [ "v-10" ] ],
+    [ "r1:1", "led_ok:A", "orange", [] ],
+    [ "uno:GND.3", "led_ok:C", "black", [ "v-35", "h45" ] ],
+    [ "uno:9", "r2:2", "purple", [ "v-15" ] ],
+    [ "r2:1", "led_err:A", "purple", [] ],
+    [ "uno:GND.3", "led_err:C", "black", [ "v-35", "h90" ] ],
+    [ "uno:2", "logic1:D0", "green", [ "v-25", "h-220", "v250" ] ],
+    [ "uno:3", "logic1:D1", "blue", [ "v-15", "h-230", "v250" ] ],
+    [ "uno:8", "logic1:D2", "orange", [ "v-10", "h-180", "v255" ] ],
+    [ "uno:9", "logic1:D3", "purple", [ "v-15", "h-170", "v270" ] ],
+    [ "uno:GND.1", "logic1:GND", "black", [ "v30", "h-120" ] ]
+  ],
+  "dependencies": {}
+}
